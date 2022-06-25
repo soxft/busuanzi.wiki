@@ -1,1 +1,1 @@
-Welcome to the busuanzi wiki!
+- [Install](install.md)
