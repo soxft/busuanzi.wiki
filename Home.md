@@ -1,1 +1,1 @@
-- [Install](Install.md)
+- [Install](Install)
