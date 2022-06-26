@@ -47,7 +47,7 @@ services:
  | EXPIRE_TIME  | 统计数据过期时间 单位秒, 请输入整数 (无任何访问, 超过这个时间后, 统计数据将被清空, 0为不过期)，默认 `2592000` |
 
 执行 `docker compose up -d` 服务将会运行在 8080 端口, 也可以自行修改 `docker-compose.yml` 指定端口
-运行后, 您可在 `data/dist` 目录中 修改静态文件, 在 `data/config.yml` 中修改配置信息
+您也可以修改 `volumes` 来指定自己的 config.yaml
 
 
 ## 3. 二进制文件运行
