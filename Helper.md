@@ -8,7 +8,7 @@
 本站总访客数 <span id="busuanzi_site_uv"></span> 人
 ```
 
-如使用我部署的 Demo, 在站点中引入 `https://busuanzi.9420.ltd/js` 指定的js文件
+如使用我部署的 Demo, 直接在站点中引入 `https://busuanzi.9420.ltd/js`
 
 > 相对于原版的不蒜子, 您可以需要修改指定的标签 ID. 如将 `busuanzi_value_page_uv` 修改为 `busuanzi_page_uv`
 
