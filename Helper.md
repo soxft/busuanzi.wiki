@@ -33,3 +33,18 @@ Ex:
 <script defer data-api="https://busuanzi.9420.ltd/api" src="https://busuanzi.9420.ltd/js"></script>
 ```
 
+## 统计方式
+
+对于 page_view 网站访问量, 每访问一次加一.
+
+对于 user_view 访客量, 会通过用户浏览器的 UserAgent 以及用户的IP地址 进行判断.
+
+> 为了防止访客重复统计, 当用户第一次访问网站后, 我们会将一段带有签名的密钥写入浏览器的 localstorage 中, 以此标注用户身份.
+
+## 其他
+
+不同于原版的 不蒜子, 我没有选择使用 jsonp 这种形式. 因为貌似有部分浏览器已经使用了更为严格的同源策略, 所以部分浏览器貌似会出现问题.
+
+我选用的是 通过 POST 请求后端, 同时携带一个 `x-bsz-referer` 请求头 来判断当前网址.
+
+所有信息在后端均使用 MD5 存储
