@@ -1,1 +1,2 @@
-- [Install](Install)
+- [安装指引](Install)
+- [帮助文档](Helper)
