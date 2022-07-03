@@ -10,7 +10,7 @@
 
 如使用我部署的 Demo, 直接在站点中引入 `https://busuanzi.9420.ltd/js`
 
-> 相对于原版的不蒜子, 您可以需要修改指定的标签 ID. 如将 `busuanzi_value_page_uv` 修改为 `busuanzi_page_uv`
+> 相对于原版的不蒜子, 您可能需要修改标签 ID. 可以继续阅读下方的可选参数.
 
 ## 可选参数
 
@@ -18,10 +18,11 @@
 | ------ | ------  | ------ |
 | data-api | http://127.0.0.1:8080/api | 不蒜子的API地址 |
 | pjax | 无 | 是否监听 pjax 变化 |
+| data-prefix | busuanzi | 标签前缀 |
 
 Ex:
 
-在一些启用了 pjax 技术的网站中, 可以在 js 标签中加入 pjax 属性, 来实现当网站切换页面时自动更新页面计数的效果. 
+在一些启用了 pjax 技术的网站中, 可以在 js 标签中加入 pjax 属性, 来实现当网站切换页面时自动更新页面计数的效果:
 
 ```html
 <script defer pjax src="https://busuanzi.9420.ltd/js"></script>
@@ -31,6 +32,12 @@ Ex:
 
 ```html
 <script defer data-api="https://busuanzi.9420.ltd/api" src="https://busuanzi.9420.ltd/js"></script>
+```
+
+不同于原版, 为了更加精简, 我们去除了 HTML ID 中的 value 字符, 但您仍然可以通过指定 `data-prefix` 属性来进行兼容:
+
+```html
+<script defer data-prefix="busuanzi_value" src="https://busuanzi.9420.ltd/js"></script>
 ```
 
 ## 统计方式
