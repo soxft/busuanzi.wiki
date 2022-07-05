@@ -12,7 +12,7 @@
 ## 2. 使用 Docker 运行
 
 在一个空文件夹中创建名为 `docker-compose.yml` 的文件, 内容为
-```docker-compose
+```yaml
 version: "3"
 services:
   redis:
