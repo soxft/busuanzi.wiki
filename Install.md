@@ -18,9 +18,7 @@
  | 环境变量        | 参数说明                                                     |
  | ------------ | ------------------------------------------------------------ |
  | API_SERVER   | busuanzi.js API地址 需要转译: https:\/\/example.com\/api       |
- | DEBUG_ENABLE | 是否开启debug模式，默认 true                                    |
  | LOG_ENABLE   | 是否开启日志，默认 true                                         |
- | EXPIRE_TIME  | 统计数据过期时间 单位秒, 请输入整数 (无任何访问, 超过这个时间后, 统计数据将被清空, 0为不过期)，默认 `2592000` |
 
 执行 `docker compose up -d` 服务将会运行在 8080 端口, 也可以自行修改 `docker-compose.yml` 指定端口
 您也可以修改 `~/data/bsz/config.yaml` 后重启容器
