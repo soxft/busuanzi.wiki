@@ -23,8 +23,8 @@
  | REDIS_PWD    | Redis 密码，默认空                                             |
 
 执行 `docker compose up -d` 服务将会运行在 8080 端口, 也可以自行修改 `docker-compose.yml` 指定端口
-您也可以修改 `~/data/bsz/config.yaml` 后重启容器
 
+您也可以修改 `~/data/bsz/config.yaml` 自定义配置, 后重启容器
 
 ## 3. 二进制文件运行
 
