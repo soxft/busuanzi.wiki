@@ -17,7 +17,7 @@
 
  | 环境变量        | 参数说明                                                     |
  | ------------ | ------------------------------------------------------------ |
- | API_SERVER   | busuanzi.js API地址 需要转译: https:\/\/example.com\/api       |
+ | API_SERVER   | busuanzi.js API地址 需要转译                                   |
  | LOG_ENABLE   | 是否开启日志，默认 true                                         |
  | REDIS_ADDR   | Redis 地址, 默认为 redis:6379                                  |
  | REDIS_PWD    | Redis 密码，默认空                                             |
