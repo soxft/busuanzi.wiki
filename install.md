@@ -9,7 +9,7 @@
 5. 通过命令 `./busuanzi` 启动程序
 
 
-## 2. 使用 Docker 运行
+## 2. 使用 Docker 运行 (Recommend)
 
 在一个空文件夹中创建名为 `docker-compose.yaml` 的文件, 内容见 [docker-compose.yaml][1]
 
