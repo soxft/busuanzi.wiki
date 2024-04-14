@@ -1,2 +1,2 @@
-- [Install](Install)
-- [Helper](Helper)
+- [Install](install)
+- [usage](usage)
