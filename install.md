@@ -4,8 +4,8 @@
 
 1. `git clone https://github.com/soxft/busuanzi.git && cd busuanzi`
 2. `go build -o busuanzi main.go`
-3. 根据提示修改 config.yml
-4. 编辑 dist/busuanzi.js 替换链接为自己的, 也可以编辑ts文件自行编译
+3. 根据提示修改 `config.yml`
+4. 编辑`dist/busuanzi.js`或编译`dist/busuanzi.ts`, 替换链接为自己部署的。
 5. 通过命令 `./busuanzi` 启动程序
 
 
@@ -28,6 +28,6 @@
 
 ## 3. 二进制文件运行
 
-您可以在 release 页面的某些版本下找到 `**-linux-adm64.zip` 之类的压缩包, 通常下载它们, 在 linux 系统, x64架构下 可以直接运行.
+您可以在 release 页面下找到 `busuanzi-*-*`, 选择适合自己的系统版本, 下载它们并结合 dist目录与 config.yaml, 可以直接运行.
 
 [1]: https://github.com/soxft/busuanzi/blob/main/docker-compose.yaml
