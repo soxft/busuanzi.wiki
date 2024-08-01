@@ -16,15 +16,19 @@
 ### 可选参数
 
  | 环境变量        | 参数说明                                                     |
- | ------------ | ------------------------------------------------------------ |
- | API_SERVER   | busuanzi.js API地址 需要转译                                   |
- | LOG_ENABLE   | 是否开启日志，默认 true                                         |
- | REDIS_ADDR   | Redis 地址, 默认为 redis:6379                                  |
- | REDIS_PWD    | Redis 密码，默认空                                             |
+ | ------------  | ----------------------------------------------------------- |
+ | API_SERVER    | busuanzi.js API地址 需要转译                                  |
+ | WEB_LOG       | 是否开启日志，默认 true                                        |
+ | REDIS_ADDRESS | Redis 地址, 默认为 redis:6379                                 |
+ | REDIS_PWD     | Redis 密码，默认空                                            |
+ | BSZ_SECRET    | 签名密钥, 使用任意长度的字符串填充                                 |
 
 执行 `docker compose up -d` 服务将会运行在 8080 端口, 也可以自行修改 `docker-compose.yml` 指定端口
 
-您也可以修改 `~/data/bsz/config.yaml` 自定义配置, 后重启容器
+您也可以修改 `~/data/bsz/config.yaml` 自定义配置, 后重启容器。
+
+> TIPS, 所有 config 内的设置, 均可使用 环境变量 覆盖
+> Ex BSZ_SECRET=123 将覆盖 config.yaml 中的 Bsz.Secret
 
 ## 3. 二进制文件运行
 
