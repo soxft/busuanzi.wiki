@@ -1,2 +1,3 @@
 - [Install](install)
+- [Api Usage](api)
 - [Usage](usage)
