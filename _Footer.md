@@ -1,1 +1,1 @@
-[首页](Home) / [安装指引](Install) / [使用帮助](Helper)
+[首页](Home) / [安装指引](Install) / [API 文档](api) / [使用帮助](Usage)
