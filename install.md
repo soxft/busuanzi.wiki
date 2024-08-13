@@ -28,7 +28,8 @@
 您也可以修改 `~/data/bsz/config.yaml` 自定义配置, 后重启容器。
 
 > TIPS, 所有 config 内的设置, 均可使用 环境变量 覆盖
-> Ex BSZ_SECRET=123 将覆盖 config.yaml 中的 Bsz.Secret
+>
+> Ex. BSZ_SECRET=123 将覆盖 config.yaml 中的 Bsz.Secret
 
 ## 3. 二进制文件运行
 
