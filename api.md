@@ -2,7 +2,7 @@
 
 Base URLs:
 
-* <a href="http://you.busuanzi.website/">http://you.busuanzi.website/</a>
+* <a href="https://busuanzi.9420.ltd">https://busuanzi.9420.ltd</a>
 
 ## POST 递增并获取数据
 
