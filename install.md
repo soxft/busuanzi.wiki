@@ -35,10 +35,20 @@
 
 ### API 转译
 
-例如, 如果您的部署网址为 `https://busuanzi.9420.ltd`, 则 请在 env 中填写 `https:\/\/busuanzi.9420.ltd`
+例如, 如果您的部署网址为 `https://busuanzi.9420.ltd`, 则请在 env 中填写 `https:\/\/busuanzi.9420.ltd`
 
 ## 3. 二进制文件运行
 
-您可以在 release 页面下找到 `busuanzi-*-*`, 选择适合自己的系统版本, 下载它们并结合 dist目录 与 config.yaml, 可以直接运行.
+```shell
+$ git clone https://github.com/soxft/busuanzi && cd busuanzi
+
+# 在 Release 中选择适合自己系统版本的二进制文件 (在 v2.8.0 后, 所有二进制文件由 Github Action 自动构建)
+$ wget https://github.com/soxft/busuanzi/releases/download/v2.8.3/busuanzi-linux-amd64-v2.8.3 -o busuanzi
+
+$ chmod +x busuanzi
+
+# 运行 busuanzi
+$ ./busuanzi
+```
 
 [1]: https://github.com/soxft/busuanzi/blob/main/docker-compose.yaml
