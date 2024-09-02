@@ -1,6 +1,6 @@
 # API 文档
 
-> [apifox 在线调试](https://apifox.com/apidoc/shared-3915ad4e-4383-4e95-988a-fdad828dc194)
+> [apifox 在线调试](https://busuanzi.apifox.cn)
 
 Base URLs:
 
