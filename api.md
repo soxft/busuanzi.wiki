@@ -1,27 +1,21 @@
-> 通过 [apifox](https://busuanzi.apifox.cn) 在线调试
+> Debug online through [apifox](https://busuanzi.apifox.cn)
 
 Base URLs:
 
 * <a href="https://busuanzi.9420.ltd">https://busuanzi.9420.ltd</a>
 
-## POST 递增并获取数据
+## Increment and Retrieve Data
 
 POST /api
 
-### 请求参数
+### Request Parameters
 
-|名称|位置|类型|必选|说明|
-|---|---|---|---|---|
-|x-bsz-referer|header|string| 否 |标识网址|
-|Authorization|header|string| 否 |标识用户身份|
+| Name                  | Location | Type   | Required | Description           |
+|-----------------------|----------|--------|----------|-----------------------|
+| x-bsz-referer         | header   | string | No       | Referrer URL          |
+| Authorization         | header   | string | No       | Identifies user       |
 
-> 返回示例
-
-> 200 Response
-
-|名称|位置|类型|必选|说明|
-|---|---|---|---|---|
-|Set-bsz-identity|header|string| 否 |设置用户标识|
+> Example Response
 
 ```json
 {
@@ -36,26 +30,30 @@ POST /api
 }
 ```
 
-### 返回结果
+> 200 Response
 
-|状态码|状态码含义|说明|数据模型|
-|---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|成功|Inline|
+| Name                  | Location | Type   | Required | Description           |
+|-----------------------|----------|--------|----------|-----------------------|
+| Set-bsz-identity      | header   | string | No       | Sets user identity     |
 
-## GET 仅获取数据
+### Response Results
+
+| Status Code | Meaning        | Description | Data Model |
+|-------------|----------------|-------------|------------|
+| 200         | [OK](https://tools.ietf.org/html/rfc7231#section-6.3.1) | Success     | Inline     |
+
+## GET Retrieve Data Only
 
 GET /api
 
-### 请求参数
+### Request Parameters
 
-|名称|位置|类型|必选|说明|
-|---|---|---|---|---|
-|x-bsz-referer|header|string| 否 |none|
-|Authorization|header|string| 否 |标识用户身份|
+| Name                  | Location | Type   | Required | Description           |
+|-----------------------|----------|--------|----------|-----------------------|
+| x-bsz-referer         | header   | string | No       | none                  |
+| Authorization         | header   | string | No       | Identifies user       |
 
-> 返回示例
-
-> 200 Response
+> Example Response
 
 ```json
 {
@@ -70,29 +68,31 @@ GET /api
 }
 ```
 
-### 返回结果
+> 200 Response
 
-|状态码|状态码含义|说明|数据模型|
-|---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|成功|Inline|
+### Response Results
 
-## PUT 仅提交数据
+| Status Code | Meaning        | Description | Data Model |
+|-------------|----------------|-------------|------------|
+| 200         | [OK](https://tools.ietf.org/html/rfc7231#section-6.3.1) | Success     | Inline     |
+
+## Submit Data Only
 
 PUT /api
 
-### 请求参数
+### Request Parameters
 
-|名称|位置|类型|必选|说明|
-|---|---|---|---|---|
-|x-bsz-referer|header|string| 否 |none|
-|Authorization|header|string| 否 |标识用户身份|
+| Name                  | Location | Type   | Required | Description           |
+|-----------------------|----------|--------|----------|-----------------------|
+| x-bsz-referer         | header   | string | No       | none                  |
+| Authorization         | header   | string | No       | Identifies user       |
 
-> 返回示例
+> Example Response
 
 > 204 Response
 
-### 返回结果
+### Response Results
 
-|状态码|状态码含义|说明|数据模型|
-|---|---|---|---|
-|204|[No Content](https://tools.ietf.org/html/rfc7231#section-6.3.5)|成功|Inline|
+| Status Code | Meaning        | Description | Data Model |
+|-------------|----------------|-------------|------------|
+| 204         | [No Content](https://tools.ietf.org/html/rfc7231#section-6.3.5) | Success     | Inline     |
