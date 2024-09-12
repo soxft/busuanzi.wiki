@@ -1,5 +1,3 @@
-# busuanzi wiki
-
 > 中文文档: https://busuanzi.apifox.cn
 
 ## Index
