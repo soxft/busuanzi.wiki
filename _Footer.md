@@ -1,1 +1,1 @@
-[首页](Home) / [安装指引](Install) / [API 文档](api) / [使用帮助](Usage)
+[中文文档](https://busuanzi.apifox.cn) / [Install](install) / [API](api) / [Usage](Usage)
