@@ -1,5 +1,3 @@
-# API 文档
-
 > 通过 [apifox](https://busuanzi.apifox.cn) 在线调试
 
 Base URLs:
