@@ -1,15 +1,15 @@
-# 不蒜子 wiki
+# busuanzi wiki
 
-> 欢迎使用 不蒜子
+> Welcome to try busuanzi
 
-## 目录
+## Index
 
-- [安装方法](install)
-- [使用方法](usage)
-- [API](api)
+- [Install](install)
+- [Usage](usage)
+- [Api(api)
 
 
-## 其他
+## Other
 
-- Demo 主页: [soxft/busuanzi-frontend](https://github.com/soxft/busuanzi-frontend)
-
+- 中文文档: https://busuanzi.apifox.cn
+- Demo FrontPage: [soxft/busuanzi-frontend](https://github.com/soxft/busuanzi-frontend)
