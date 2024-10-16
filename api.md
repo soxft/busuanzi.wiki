@@ -1,4 +1,4 @@
-> Debug online through [apifox](https://busuanzi.apifox.cn)
+> Debug online through [Apifox](https://busuanzi.apifox.cn)
 
 Base URLs:
 
