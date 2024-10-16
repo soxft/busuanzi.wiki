@@ -1,3 +1,5 @@
+> [中文文档](https://busuanzi.apifox.cn/doc-5083722)
+
 ## Quick usage
 
 ```html
