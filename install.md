@@ -1,4 +1,6 @@
 > You can choose one of the following three ways to run it.
+>
+> [中文文档](https://busuanzi.apifox.cn/doc-5083724)
 
 ## 1. Compile from Source
 
