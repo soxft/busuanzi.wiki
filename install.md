@@ -18,7 +18,7 @@ Create a file named `docker-compose.yaml` in an empty folder. See [docker-compos
 
  | Environment Variable | Description                                                |
  | ------------------- | ----------------------------------------------------------- |
- | API_SERVER          | The API address for busuanzi.js, needs to be translated *   |
+ | API_SERVER          | The API address for busuanzi.js                             |
  | WEB_LOG             | Whether to enable logging, default is true                  |
  | REDIS_ADDRESS       | Redis address, defaults to redis:6379                       |
  | REDIS_PASSWORD      | Redis password, defaults to empty                           |
@@ -35,6 +35,8 @@ You can also modify `~/data/bsz/config.yaml` for custom configurations, then res
 > Ex. BSZ_SECRET = 123 will override Bsz.Secret in config.yaml.
 
 ### API Translation
+
+> Before 2.8.6, Translation was needed
 
 For example, if your deployment URL is `https://busuanzi.9420.ltd`, please fill in the env as `https:\/\/busuanzi.9420.ltd`.
 
