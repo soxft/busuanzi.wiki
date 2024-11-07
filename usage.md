@@ -25,19 +25,34 @@ If you're using my deployed demo, just include `https://busuanzi.9420.ltd/js` di
 
 Ex:
 
-On websites that enable pjax technology, you can add the pjax attribute to the js tag to automatically update page counts when switching pages:
+1. On websites that enable pjax technology, you can add the pjax attribute to the js tag to automatically update page counts when switching pages:
 
 ```html
 <script defer pjax src="https://busuanzi.9420.ltd/js"></script>
 ```
 
-You can use the data-api attribute to specify the backend API endpoint:
+2. You can use the data-api attribute to specify the backend API endpoint:
 
 ```html
 <script defer data-api="https://busuanzi.9420.ltd/api" src="https://busuanzi.9420.ltd/js"></script>
 ```
 
-Unlike the original version, we've removed the `value` characters from the HTML IDs for brevity, but you can still maintain compatibility by specifying the data-prefix attribute:
+3. You can use the data-style attribute to specify the display style of the data.
+
+```html
+<script defer data-style="short" src="https://busuanzi.9420.ltd/js"></script>
+```
+
+- short
+Displays in short form, e.g., 1024 will be shown as 1k.
+
+- comma
+Separates data with commas, e.g., 1024 will be shown as 1,024.
+
+- default
+Default mode, displays the full data.
+
+4. Unlike the original version, we've removed the `value` characters from the HTML IDs for brevity, but you can still maintain compatibility by specifying the data-prefix attribute:
 
 ```html
 <script defer data-prefix="busuanzi_value" src="https://busuanzi.9420.ltd/js"></script>
