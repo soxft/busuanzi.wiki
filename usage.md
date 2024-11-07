@@ -43,14 +43,14 @@ Ex:
 <script defer data-style="short" src="https://busuanzi.9420.ltd/js"></script>
 ```
 
-- short
-Displays in short form, e.g., 1024 will be shown as 1k.
+- short: 
+ Displays in short form, e.g. 1024 will be shown as 1k.
 
-- comma
-Separates data with commas, e.g., 1024 will be shown as 1,024.
+- comma: 
+ Separates data with commas, e.g. 1024 will be shown as 1,024.
 
-- default
-Default mode, displays the full data.
+- default: 
+ Default mode, displays the full data.
 
 4. Unlike the original version, we've removed the `value` characters from the HTML IDs for brevity, but you can still maintain compatibility by specifying the data-prefix attribute:
 
